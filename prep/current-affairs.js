@@ -29,9 +29,33 @@
 const CURRENT_AFFAIRS = {
   /* When a run last wrote to this file. Shown on screen, so the age of what
      you are reading is never a guess. */
-  updated: "2026-12-10",
+  updated: "2026-12-11",
 
   items: [
+    {
+      date: "2026-12-11",
+      topic: "Sports",
+      headline: "8th Khelo India Youth Games opens in Telangana: 11-22 December, 29 sports, six cities, Telangana hosts for the first time",
+      why: "Edition + dates + host is the set. The eighth Khelo India Youth Games begins on 11 December at Lal Bahadur Shastri Stadium, Hyderabad, inaugurated by Union Sports Minister Mansukh Mandaviya and Chief Minister A. Revanth Reddy, and runs to 22 December across Hyderabad, Khammam, Karimnagar, Hanumakonda, Mahabubnagar and Nizamabad. About 5,914 under-18 athletes compete in 29 sports (27 medal disciplines plus demonstration sports); Telangana is hosting the Games for the first time, and softball makes its medal debut.",
+      source: "Siasat",
+      url: "https://www.siasat.com/telangana-gears-up-for-khelo-india-youth-games-starting-on-dec-11-3597468/",
+    },
+    {
+      date: "2026-12-10",
+      topic: "Polity",
+      headline: "Constitution (132nd Amendment) Bill reaches 14-state ratification mark: Odisha, West Bengal, Uttarakhand and Gujarat ratify on 10 December",
+      why: "Threshold + article + quota is the set. On 10 December the Constitution (132nd Amendment) Bill, 2026 reached ratification by 14 of the 28 State legislatures - the minimum required under Article 368 before it can be sent to the President for assent - after Odisha, West Bengal, Uttarakhand and Gujarat ratified it the same day; Keralam became the first State to reject the ratification resolution. The Bill links 33 per cent reservation for women in the Lok Sabha and State Assemblies with a 50 per cent increase in legislative seats through delimitation; Parliament passed it on 1 December (Lok Sabha, 363-166) and 3 December (Rajya Sabha, 177-65).",
+      source: "The Week (PTI)",
+      url: "https://www.theweek.in/wire-updates/national/2026/12/10/132-constitution-amendment-bill-reaches-14-state-threshold-paves-way-for-presidential-assent.html",
+    },
+    {
+      date: "2026-12-10",
+      topic: "Environment",
+      headline: "India ratifies BBNJ Agreement (High Seas Treaty) under UNCLOS; signed September 2024, treaty in force since 17 January 2026",
+      why: "Treaty + parent convention + dates is the set. The Union Cabinet has ratified the BBNJ Agreement - the Agreement under the UN Convention on the Law of the Sea (UNCLOS) on conservation and sustainable use of marine biological diversity of areas beyond national jurisdiction, known as the High Seas Treaty - announced on 10 December. India signed it in September 2024; the Agreement entered into force internationally on 17 January 2026, 120 days after the 60th ratification. The Ministry of Earth Sciences will coordinate implementation, and the first Conference of the Parties meets at UN Headquarters, New York, from 11 to 22 January 2027.",
+      source: "Press Information Bureau",
+      url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347874&reg=48&lang=2",
+    },
     {
       date: "2026-12-10",
       topic: "Summits",
@@ -89,6 +113,30 @@ const CURRENT_AFFAIRS = {
       url: "https://www.theweek.in/wire-updates/sports/2026/12/09/india-dominate-team-finals-with-five-gold-medals-at-fazza-para-archery-series.html",
     },
     {
+      date: "2026-12-09",
+      topic: "Schemes",
+      headline: "Cabinet approves National Policy for Heritage Public-Private Partnerships: ticketed monuments to rise from 144 to 500, Rs.10,000 crore private investment targeted",
+      why: "Numbers + vision line is the set. On 9 December the Union Cabinet approved the National Policy for Heritage Public-Private Partnerships (Heritage PPP), under the vision 'Vikas Bhi, Virasat Bhi', to bring private investment and expertise into visitor infrastructure and services at Centrally Protected Monuments while conservation and regulation stay with the Government. Ticketed monuments will expand from 144 to 500 in phases, mobilising about Rs.10,000 crore in private investment over three years through 15-year concessions, with about 80,000 direct jobs expected; India has over 3,600 Centrally Protected Monuments and 45 UNESCO World Heritage Sites.",
+      source: "Press Information Bureau",
+      url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347694&reg=48&lang=2",
+    },
+    {
+      date: "2026-12-09",
+      topic: "Schemes",
+      headline: "PM-DevINE 2.0: Cabinet continues MDoNER schemes for 2026-27 to 2030-31 with Rs.30,000 crore outlay, fully Centre-funded",
+      why: "Merger + outlay + cycle is the set. On 9 December the Union Cabinet approved continuation of the Ministry of Development of North Eastern Region (MDoNER) Central Sector Schemes for the 16th Finance Commission cycle, FY 2026-27 to FY 2030-31, with a total outlay of Rs.30,000 crore (Rs.20,000 crore initial, including about Rs.10,000 crore committed liabilities, plus about Rs.10,000 crore that may be approved in the third year). PM-DevINE, NESIDS (Roads) and NESIDS-OTRI merge into PM-DevINE 2.0, alongside Schemes of the North Eastern Council and Special Development Packages; all remain 100 per cent centrally funded and cover all eight North Eastern States.",
+      source: "Prime Minister of India",
+      url: "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-continuation-of-the-central-sector-schemes-of-the-ministry-of-development-of-north-eastern-region-mdoner-during-the-16th-finance-commission-cycle-fy-2026-27-to-fy-2030-31/?comment=disable",
+    },
+    {
+      date: "2026-12-09",
+      topic: "Economy",
+      headline: "Copra MSP for 2027 season fixed: milling copra Rs.12,428 per quintal, ball copra Rs.12,917 per quintal",
+      why: "Two rates + hikes + agencies is the set. On 9 December the Cabinet Committee on Economic Affairs approved the Minimum Support Price for copra for the 2027 season at Rs.12,428 per quintal for Fair Average Quality milling copra (up Rs.401) and Rs.12,917 per quintal for ball copra (up Rs.417), on the recommendations of the Commission for Agricultural Costs and Prices, with a financial outlay of Rs.979.11 crore. NAFED and NCCF continue as Central Nodal Agencies for procurement under the Price Support Scheme.",
+      source: "The Hindu BusinessLine",
+      url: "https://www.thehindubusinessline.com/economy/agri-business/government-fixes-2027-copra-msp-at-12428-for-milling-and-12917-for-ball-copra/article71795460.ece",
+    },
+    {
       date: "2026-12-08",
       topic: "Schemes",
       headline: "Mahalakshmi scheme completes three years: Telangana RTC occupancy up from 67% to 89%, 382 crore free journeys, Rs.13,458 crore saved",
@@ -143,6 +191,14 @@ const CURRENT_AFFAIRS = {
       why: "Event + scores is the set. Olympian Aishwary Pratap Singh Tomar of Madhya Pradesh won the Senior Men 50m Rifle 3 Positions gold at the 69th National Shooting Championship Competitions at the Balewadi Shooting Ranges, Pune, on 8 December, scoring 358.9 to finish 2.5 points clear of Maharashtra's Rudrankksh B. Patil (356.4), with Army Marksmanship Unit's Ganga Singh taking bronze (344.1). Maharashtra's Vedant Nitin Waghmare won the Junior Men title with 349.2. The championships are organised by the National Rifle Association of India under ISSF rules; Navy won the senior team gold and Maharashtra the junior team gold.",
       source: "Telangana Today",
       url: "https://telanganatoday.com/aishwary-pratap-singh-tomar-vedant-waghmare-win-gold-at-national-shooting-championships",
+    },
+    {
+      date: "2026-12-08",
+      topic: "States",
+      headline: "Singareni regains Koyagudem-3 coal block in Coal Ministry auction: 83.7 million tonnes extractable, about 26 years of mining",
+      why: "Block + reserves + grades is the set. On 8 December Singareni Collieries Company Ltd (SCCL) secured the Koyagudem-3 open-cast coal block in the Yellandu area in an auction conducted by the Union Ministry of Coal, regaining after four years a block that had gone to a private company in 2022. The block holds 83.7 million tonnes (837 lakh tonnes) of extractable G-13 and G-14 grade coal, with annual production capacity of about 40 lakh tonnes for nearly 26 years; it is Singareni's third coal block secured through auctions in five months, a day after winning the Sravanapalli block.",
+      source: "The Hindu",
+      url: "https://www.thehindu.com/news/national/telangana/singareni-regains-koyagudem-3-oc-coal-block/article71791842.ece",
     },
     {
       date: "2026-12-07",
@@ -5387,14 +5443,6 @@ const CURRENT_AFFAIRS = {
       why: "Award + country + recipient is the standard triple. The Bharti Enterprises chairman received France's highest civilian distinction from President Macron for strengthening India–France economic ties. He had received the Padma Bhushan in 2007.",
       source: "AffairsCloud",
       url: "https://affairscloud.com/current-affairs-14-october-2026/",
-    },
-    {
-      date: "2026-10-11",
-      topic: "Schemes",
-      headline: "Lakshadweep declared 100% literate Union Territory under ULLAS",
-      why: "First-UT claim plus scheme facts. Declared by Administrator Praful Patel at Kavaratti; the 1,113 adult learners identified in the initial survey all cleared the Foundational Literacy and Numeracy Assessment Test (FLNAT). ULLAS (Nav Bharat Saaksharta Karyakram) is the adult-education scheme for ages 15+, running 2022–23 to 2026–27.",
-      source: "The Hindu",
-      url: "https://www.thehindu.com/news/national/kerala/lakshadweep-becomes-100-literate-union-territory/article71574652.ece",
     },
 
   ],
