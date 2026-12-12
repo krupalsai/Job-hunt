@@ -29,7 +29,7 @@
 const CURRENT_AFFAIRS = {
   /* When a run last wrote to this file. Shown on screen, so the age of what
      you are reading is never a guess. */
-  updated: "2026-12-11",
+  updated: "2026-12-12",
 
   items: [
     {
@@ -39,6 +39,70 @@ const CURRENT_AFFAIRS = {
       why: "Edition + dates + host is the set. The eighth Khelo India Youth Games begins on 11 December at Lal Bahadur Shastri Stadium, Hyderabad, inaugurated by Union Sports Minister Mansukh Mandaviya and Chief Minister A. Revanth Reddy, and runs to 22 December across Hyderabad, Khammam, Karimnagar, Hanumakonda, Mahabubnagar and Nizamabad. About 5,914 under-18 athletes compete in 29 sports (27 medal disciplines plus demonstration sports); Telangana is hosting the Games for the first time, and softball makes its medal debut.",
       source: "Siasat",
       url: "https://www.siasat.com/telangana-gears-up-for-khelo-india-youth-games-starting-on-dec-11-3597468/",
+    },
+    {
+      date: "2026-12-11",
+      topic: "Sports",
+      headline: "Khelo India Youth Games 2026: Rajasthan's Lokesh Choudhary wins first gold of the Games, boys' 1000m cycling time trial in 1:09.072",
+      why: "First gold + event + time is the set. On the opening day of the 8th Khelo India Youth Games in Hyderabad on 11 December, Rajasthan's Lokesh Choudhary won the Games' first gold medal in the boys' 1000m individual time trial at the Cycling Velodrome near Osmania University, clocking 1:09.072, and then teamed with Rajneesh and Vikas Kharra to win the boys' team sprint in 1:07.231. Maharashtra won the girls' team sprint and I. S. Bridney of Andaman and Nicobar Islands won the girls' 500m individual time trial in 38.119 seconds. A total of 275 gold, 276 silver and 373 bronze medals are on offer at the Games.",
+      source: "Siasat",
+      url: "https://www.siasat.com/kiyg-telangana-2026-rajasthan-cyclist-bags-individual-team-gold-3598731/amp/",
+    },
+    {
+      date: "2026-12-11",
+      topic: "States",
+      headline: "Operation Octopus 4.0: Hyderabad Cyber Crime Police arrest 61, including four bank employees, in nationwide cyber-fraud crackdown",
+      why: "Operation + arrests + network size is the set. Hyderabad Cyber Crime Police announced on 11 December that Operation Octopus 4.0 - 11 special teams across eight states and Delhi - arrested 61 people, including four bank employees, 42 mule account holders, seven account suppliers and five SIM card suppliers. The accused are linked to 41 mule bank accounts in 36 Hyderabad cases with victim losses of over Rs.23.39 crore, and to about 350 cybercrime cases across India involving about Rs.80 crore. Police Commissioner Mahesh Muralidhar Bhagwat briefed the media; Operation Octopus 1.0 in February 2026 had arrested 117 people across 16 states.",
+      source: "Telangana Today",
+      url: "https://telanganatoday.com/cybercrime-police-arrest-61-in-crackdown",
+    },
+    {
+      date: "2026-12-11",
+      topic: "Health",
+      headline: "Telangana Nipah update: no new cases on 11 December; 209 tested, six positive confined to Jagtial and Karimnagar",
+      why: "Numbers + districts is the set. Telangana's Nipah daily bulletin for 11 December reported no new cases or deaths for the second straight day: all 78 samples tested that day were negative, taking the cumulative total to 209 tested with six confirmed positives, confined to Jagtial and Karimnagar districts. A total of 699 people were under monitoring - 447 in home quarantine and 252 in hospital isolation. The outbreak, Telangana's first recorded Nipah cluster, is linked to suspected consumption of contaminated raw palm sap (toddy); a 10-member National Joint Outbreak Response Team from ICMR and NCDC and a mobile BSL-3 laboratory are deployed.",
+      source: "Deccan Herald",
+      url: "https://www.deccanherald.com/india/telangana/no-new-cases-of-nipah-telangana-govt-4250533",
+    },
+    {
+      date: "2026-12-11",
+      topic: "States",
+      headline: "President Murmu's annual winter sojourn in Hyderabad from 18 December; PJTSAU and EFLU convocations on 21 December",
+      why: "Dates + place + universities is the set. Officials announced on 11 December that President Droupadi Murmu will arrive in Hyderabad on 18 December for her annual winter sojourn at Rashtrapati Nilayam, Bollarum, and will attend the convocations of Professor Jayashankar Telangana State Agricultural University (PJTSAU) and the English and Foreign Languages University (EFLU) on 21 December. Chief Secretary Sanjay Jaju reviewed the arrangements at the Secretariat. Rashtrapati Nilayam in Hyderabad is one of the President's official residences used for the annual southern sojourn.",
+      source: "The Week",
+      url: "https://www.theweek.in/wire-updates/national/2026/12/11/president-murmu-to-begin-annual-winter-sojourn-in-hyderabad-from-dec-18.html",
+    },
+    {
+      date: "2026-12-11",
+      topic: "Infrastructure",
+      headline: "Khelo India swimming pool and synthetic tennis courts inaugurated at Osmania University, Hyderabad",
+      why: "Facility + place + scheme is the set. Union Sports Minister Mansukh Mandaviya and Union Minister G. Kishan Reddy inaugurated a swimming pool and synthetic tennis courts built under the Khelo India scheme at Osmania University, Hyderabad, on 11 December, the opening day of the 8th Khelo India Youth Games. The state government is spending about Rs.203 crore on organising the Games, with about Rs.21 crore from the Centre.",
+      source: "The Tribune",
+      url: "https://www.tribuneindia.com/news/sports/union-ministers-mandaviya-kishan-reddy-inaugurate-khelo-india-swimming-pool-synthetic-tennis-courts-at-osmania-university-in-hyderabad/",
+    },
+    {
+      date: "2026-12-11",
+      topic: "Summits",
+      headline: "PM Modi arrives in Toronto for Canada visit; Ottawa talks with PM Mark Carney on 12 December",
+      why: "Leg + host + agenda is the set. Prime Minister Narendra Modi arrived in Toronto on 11 December on the Canada leg of his four-nation tour, his first standalone bilateral visit to Canada since 2015, and addressed the Indian diaspora at the Rogers Centre. On 12 December he holds talks in Ottawa with Prime Minister Mark Carney on trade and investment, energy, critical minerals, defence and security, education and people-to-people ties, with the two sides working towards a Comprehensive Economic Partnership Agreement (CEPA). The visit follows a nearly year-and-a-half diplomatic row that began in mid-2023.",
+      source: "ThePrint",
+      url: "https://theprint.in/world/pm-modi-arrives-in-canada-to-further-strengthen-bilateral-partnership-across-multiple-areas/3124452/",
+    },
+    {
+      date: "2026-12-11",
+      topic: "Schemes",
+      headline: "Uttar Pradesh announces CM KAMAL Yojana: Rs.20,000 aid and interest-free loans up to Rs.10 lakh for 3 crore women",
+      why: "Scheme + full form + numbers is the set. Uttar Pradesh Chief Minister Yogi Adityanath announced the CM KAMAL Yojana - Chief Minister Kaushal Atmanirbhar Mahila Labh Yojana - in the Assembly on 11 December. Women aged 18 to 60 who are registered voters in Uttar Pradesh will get Rs.20,000 in two instalments of Rs.10,000 (the first by 25 December) and collateral-free, interest-free bank loans of Rs.5 lakh to Rs.10 lakh to set up enterprises, with an additional Rs.10,000 grant after loan disbursal; government employees are excluded.",
+      source: "Moneycontrol",
+      url: "https://www.moneycontrol.com/news/india/rs-10-000-aid-interest-free-loans-yogi-adityanath-announces-women-s-welfare-scheme-ahead-of-up-elections-14101670.html",
+    },
+    {
+      date: "2026-12-11",
+      topic: "Sports",
+      headline: "Shubhankar Sharma wins Jaipur Open 2026, his ninth PGTI title, with 15-under 265",
+      why: "Winner + score + title count is the set. Shubhankar Sharma won the Jaipur Open 2026 at Rambagh Golf Club on 11 December, finishing 15-under 265 to beat Saurav Rathi by one stroke in the opening event of the DP World PGTI Tour 2026-27 season (8-11 December). It is his ninth career PGTI title and his third of 2026.",
+      source: "Sportstar",
+      url: "https://sportstar.thehindu.com/other-sports/indian-sports-updates-wrap-december-11-friday-results-today-headlines-india-games/article71804058.ece",
     },
     {
       date: "2026-12-10",
@@ -63,6 +127,46 @@ const CURRENT_AFFAIRS = {
       why: "Firsts + editions + dates is the set. Prime Minister Narendra Modi began an eight-day four-nation tour on 10 December covering the Czech Republic (10-11 December), Canada (11-12 December), the United States and Belgium (16-17 December). In Prague he becomes the first Indian prime minister to visit the Czech Republic since its formation in 1993, meeting Prime Minister Andrej Babis and President Petr Pavel. The Canada leg is his first standalone bilateral visit there since 2015, with talks with Prime Minister Mark Carney in Ottawa. In Miami he attends the 21st G20 Leaders' Summit on 14-15 December, addressing sessions on Growth and Deregulation, Energy Abundance and Innovation. The tour ends in Brussels, where he and European Commission President Ursula von der Leyen are to sign the India-EU Free Trade Agreement.",
       source: "WION",
       url: "https://www.wionews.com/india-news/pm-modi-to-make-historic-first-ever-visit-to-czech-republic-during-four-nation-tour-1796836240253/amp",
+    },
+    {
+      date: "2026-12-10",
+      topic: "Diplomacy",
+      headline: "India and Czech Republic elevate ties to Strategic Partnership; seven agreements, target to triple trade in five years",
+      why: "Upgrade + agreements + trade target is the set. At talks in Prague on 10 December, Prime Minister Narendra Modi and Czech Prime Minister Andrej Babis agreed to elevate India-Czech Republic relations to a Strategic Partnership, adopted a Joint Statement and a Comprehensive Joint Action Plan, and set up Joint Working Groups on Mining and Education. Seven agreements were concluded covering environment, nuclear energy, health, sports, defence and mobility, with a target of tripling bilateral trade - currently over USD 4 billion a year - in five years. The Czech Republic reaffirmed support for India's permanent membership of a reformed UN Security Council and for its Nuclear Suppliers Group membership. Modi met President Petr Pavel at Prague Castle on 11 December.",
+      source: "PIB",
+      url: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348115&lang=1&reg=3",
+    },
+    {
+      date: "2026-12-10",
+      topic: "International",
+      headline: "Gadi Eisenkot sworn in as Israel's 15th Prime Minister after Knesset confidence vote 58-50 ends Netanyahu's rule",
+      why: "Person + vote + ordinal is the set. Former Israel Defense Forces chief of staff Gadi Eisenkot, 66, was sworn in as Israel's 15th prime minister on 10 December after the Knesset voted 58-50 to approve his government - Israel's 38th - ending Benjamin Netanyahu's latest term; Netanyahu, Israel's longest-serving prime minister, became leader of the opposition. Eisenkot's Yashar-led coalition is a minority government in the 120-member Knesset, backed in the vote by the eight lawmakers of the Arab-led Ra'am party while the 11-member Joint List abstained.",
+      source: "The Times of Israel",
+      url: "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/",
+    },
+    {
+      date: "2026-12-10",
+      topic: "Awards",
+      headline: "Navi Pillay receives 2026 Nobel Peace Prize at Oslo City Hall on 10 December, Human Rights Day",
+      why: "Laureate + venue + date is the set. South African jurist Navanethem 'Navi' Pillay, 85, received the 2026 Nobel Peace Prize at Oslo City Hall on 10 December - the anniversary of Alfred Nobel's death and International Human Rights Day - presented by Norwegian Nobel Committee chair Jorgen Watne Frydnes. Pillay, a jurist of Indian origin, was the first non-white woman to serve on South Africa's High Court, a former UN High Commissioner for Human Rights and a former International Criminal Court judge; she was cited 'for her efforts to promote peace and international law'. The other Nobel Prizes were presented the same day in Stockholm by King Carl XVI Gustaf.",
+      source: "The Hindu",
+      url: "https://www.thehindu.com/news/international/navi-pillay-receives-nobel-peace-prize-in-norway-says-living-through-apartheid-taught-her-change-is-possible/article71800003.ece",
+    },
+    {
+      date: "2026-12-10",
+      topic: "Sports",
+      headline: "India win 10th SABA Basketball Championship unbeaten, seventh title; Vishesh Bhriguvanshi retires from international basketball",
+      why: "Edition + record + retirement is the set. India won the 10th South Asian Basketball Association (SABA) Championship in Chennai, completing an unbeaten run with a 121-64 win over Bhutan in their final round-robin match on 10 December - four wins from four, each by at least 50 points and each crossing 100 points. It is India's seventh SABA title; India have won every edition they have entered. Arjuna Awardee Vishesh Bhriguvanshi announced his retirement from international basketball at the tournament.",
+      source: "The Week",
+      url: "https://www.theweek.in/wire-updates/sports/2026/12/11/basketball-india-become-saba-champions-veteran-vishesh-announces-retirement.html",
+    },
+    {
+      date: "2026-12-10",
+      topic: "Digital",
+      headline: "DoT moves SIM binding for messaging apps to graded rollout; existing users as of 31 December get transition, no abrupt lockout",
+      why: "Change + deadline + who is covered is the set. On 10 December the Department of Telecommunications directed that SIM binding for major app-based communication services - WhatsApp, Telegram, Signal, JioChat, Arattai and ShareChat - be implemented by 31 December 2026 through a graded, non-intrusive transition for users existing on that date: automated SIM verification, in-app guidance, flagging of non-SIM-bound accounts and phased restrictions before continued use is made conditional on binding. SIM binding ties a messaging account to the KYC-verified SIM used to register it, so the app stops working if that SIM is removed or deactivated; the mandate, first issued on 28 November 2025 to curb cyber fraud, is not withdrawn.",
+      source: "PIB",
+      url: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348099&lang=2&reg=48",
     },
     {
       date: "2026-12-09",
@@ -135,6 +239,22 @@ const CURRENT_AFFAIRS = {
       why: "Two rates + hikes + agencies is the set. On 9 December the Cabinet Committee on Economic Affairs approved the Minimum Support Price for copra for the 2027 season at Rs.12,428 per quintal for Fair Average Quality milling copra (up Rs.401) and Rs.12,917 per quintal for ball copra (up Rs.417), on the recommendations of the Commission for Agricultural Costs and Prices, with a financial outlay of Rs.979.11 crore. NAFED and NCCF continue as Central Nodal Agencies for procurement under the Price Support Scheme.",
       source: "The Hindu BusinessLine",
       url: "https://www.thehindubusinessline.com/economy/agri-business/government-fixes-2027-copra-msp-at-12428-for-milling-and-12917-for-ball-copra/article71795460.ece",
+    },
+    {
+      date: "2026-12-09",
+      topic: "Appointments",
+      headline: "Rohan Bopanna appointed India's Davis Cup captain, succeeding Rohit Rajpal; term 15 December 2026 to 31 December 2027",
+      why: "Person + post + predecessor + term is the set. The All India Tennis Association appointed former world No. 1 doubles player Rohan Bopanna, 46, as captain of India's Davis Cup team on 9 December, hours after Rohit Rajpal stepped down after a seven-year tenure; Rajpal had succeeded Mahesh Bhupathi in 2019. Bopanna's term runs from 15 December 2026 to 31 December 2027, and his first assignment is the Davis Cup Qualifiers first-round home tie against Canada on 5-7 February 2027, likely in Chennai.",
+      source: "The Hindu",
+      url: "https://www.thehindu.com/sport/tennis/rohan-bopanna-appointed-indias-davis-cup-captain-replaces-rohit-rajpal/article71795908.ece",
+    },
+    {
+      date: "2026-12-09",
+      topic: "Diplomacy",
+      headline: "Cabinet approves India-Myanmar Coastal Shipping Agreement: five-year pact under Act East Policy",
+      why: "Pact + duration + policy is the set. The Union Cabinet chaired by Prime Minister Narendra Modi approved on 9 December the signing and ratification of the Agreement on Coastal Shipping between India and Myanmar. The agreement creates a framework for shipping companies and shipowners of both countries to run coastal services with their own or chartered vessels, with reciprocal treatment of vessels, crew and goods, simplified port and customs procedures, a standard operating procedure and a joint shipping committee. It remains in force for five years, is reviewed after four, can be terminated with six months' notice, and has no financial implications; it is aligned with India's Act East Policy.",
+      source: "DD India",
+      url: "https://ddindia.co.in/2026/12/cabinet-approves-india-myanmar-coastal-shipping-agreement-to-boost-maritime-connectivity-and-trade/",
     },
     {
       date: "2026-12-08",
@@ -3160,23 +3280,6 @@ const CURRENT_AFFAIRS = {
       source: "The Hindu",
       url: "https://www.thehindu.com/news/national/telangana/g5-indiramma-housing-towers-in-nalgonda-warangal-nizamabad-and-karimangar-corporations-telangana-minister/article71666775.ece",
     },
-
-    /* {
-         date: "2026-10-15",              // when it happened, not when written
-         topic: "Defence",                // the badge — one word, the GA section it sits in
-         headline: "…",
-         why: "what to actually remember, and why this paper would ask it",
-         source: "PIB",
-         url: "https://…",
-         exams: ["ssc-cgl"],              // omit for all
-       }
-
-       EVERY entry below was returned by a search with the date attached, per
-       rule 3 in MENTOR.md. Where a report gave no day, the item was DROPPED
-       rather than given a plausible-looking date — an undated fact is not
-       usable in a hall, and a guessed date is worse than no entry because it
-       looks checked. */
-
     {
       date: "2026-11-04",
       topic: "Defence",
@@ -4025,7 +4128,6 @@ const CURRENT_AFFAIRS = {
       source: "Question Paper 4 Exam",
       url: "https://questionpaper4exam.com/daily-current-affairs-28-october-2026/",
     },
-
     {
       date: "2026-10-26",
       topic: "Polity",
@@ -4506,7 +4608,6 @@ const CURRENT_AFFAIRS = {
       source: "FreeJobAlert",
       url: "https://www.freejobalert.com/articles/daily-current-affairs-22-october-2026-10470",
     },
-
     {
       date: "2026-10-22",
       topic: "Science",
@@ -4731,7 +4832,6 @@ const CURRENT_AFFAIRS = {
       source: "The Hindu",
       url: "https://www.thehindu.com/news/morning-digest-october-20-2026/article71603098.ece",
     },
-
     {
       date: "2026-10-20",
       topic: "Economy",
@@ -5404,47 +5504,6 @@ const CURRENT_AFFAIRS = {
       source: "Saachi Baat",
       url: "https://saachibaat.com/politics/todays-top-news-14-october-2026/",
     },
-    {
-      date: "2026-10-12",
-      topic: "Polity",
-      headline: "Telangana issues road-safety fund guidelines under GO Ms No. 48; funds face mandatory CAG audit",
-      why: "GO number + audit rule + council is the askable set. Issued on 12 October, the guidelines put state and district road-safety funds under mandatory CAG audit, set up a State Road Safety Council chaired by the CM, and brought the ADGP (Road Safety) office under the council.",
-      source: "Deccan Chronicle",
-      url: "https://www.deccanchronicle.com/southern-states/telangana/telangana-issues-guidelines-on-road-safety-funds-1996748",
-    },
-    {
-      date: "2026-10-12",
-      topic: "Science",
-      headline: "8th UK–India Science and Innovation Council launches the Technology Translation Partnership",
-      why: "Edition + co-chairs + two outcomes is the set. Held 12 October 2026 in New Delhi, co-chaired by Jitendra Singh and the UK’s Jonathan Reynolds: the UK–India Technology Translation Partnership (UK Catapults × India’s S&T Clusters, with the Office of the Principal Scientific Adviser) and the BRIC–CDFD–ONT India Genomics Centre of Excellence.",
-      source: "FreeJobAlert",
-      url: "https://www.freejobalert.com/articles/daily-current-affairs-17-october-2026-10467",
-    },
-    {
-      date: "2026-10-12",
-      topic: "Appointments",
-      headline: "President Murmu appoints governors in six states in a major reshuffle",
-      why: "Name-to-state mapping is the cheapest mark in this section. Kerala: Om Prakash Mathur; Tamil Nadu: Rajendra Vishwanath Arlekar; Odisha: Braj Mohan Ram; Karnataka: Sudha Yadav; Uttarakhand: Dhal Singh Bisen; Sikkim: Dushyant Gautam.",
-      source: "AffairsCloud",
-      url: "https://affairscloud.com/current-affairs-14-october-2026/",
-    },
-    {
-      date: "2026-10-12",
-      topic: "Awards",
-      headline: "Nobel season 2026 closes: Economics to Hall and Woodford, Peace to Navi Pillay",
-      why: "Two laureate facts in one. Economics (Sveriges Riksbank Prize): Robert E. Hall (Stanford) and Michael Woodford (Columbia) for microeconomic foundations of macroeconomic stabilisation. Peace (announced 9 Oct): South African jurist Navi Pillay, former UN High Commissioner for Human Rights and ICC judge.",
-      source: "The Hindu",
-      url: "https://www.thehindu.com/business/Economy/nobel-prize-in-economics-2026-announced-robert-e-hall-michael-woodford/article71573945.ece",
-    },
-    {
-      date: "2026-10-12",
-      topic: "Awards",
-      headline: "Sunil Bharti Mittal named Knight of France's Legion of Honour",
-      why: "Award + country + recipient is the standard triple. The Bharti Enterprises chairman received France's highest civilian distinction from President Macron for strengthening India–France economic ties. He had received the Padma Bhushan in 2007.",
-      source: "AffairsCloud",
-      url: "https://affairscloud.com/current-affairs-14-october-2026/",
-    },
-
   ],
 
   /* Verified working when added. A dead link in a study app is worse than no
